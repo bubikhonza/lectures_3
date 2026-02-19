@@ -1,2 +1,2 @@
-# lectures_3
-Kurz
+# Toto je ukazkovy projekt
+Ahoj vsichni !!!
